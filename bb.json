@@ -1,12 +1,12 @@
 {
-    "version": "2.2.1",
+    "version": "2.2.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/chandrasekar-r/bitbucket-cli/releases/download/v2.2.1/bb_2.2.1_windows_amd64.zip",
+            "url": "https://github.com/chandrasekar-r/bitbucket-cli/releases/download/v2.2.2/bb_2.2.2_windows_amd64.zip",
             "bin": [
                 "bb.exe"
             ],
-            "hash": "24b3e3d063a76889fa781762b07fcccaa18a1785c8d01f47dd603e28fdb5ae92"
+            "hash": "fbb510ca1f4c021dc4ff2063a9a43eef5e4790bbd722f6a4c0b1bdc95b3779b7"
         }
     },
     "homepage": "https://github.com/chandrasekar-r/bitbucket-cli",
